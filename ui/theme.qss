@@ -1,0 +1,127 @@
+/* WeGo Robot Arm Studio 다크 팔레트 (agilex_arm_studio/src/precision.css 와 스크린샷 기준)
+   bg #0b141c · surface #0f1b24 · line #1f2f3a · text #e6edf3 · muted #8a9aa8 · accent #22c3e6 */
+* { font-family: "Noto Sans CJK KR"; font-size: 14px; color: #e6edf3; }
+QMainWindow, QWidget#root, QWidget#page, QScrollArea, QScrollArea > QWidget > QWidget { background: #0b141c; }
+QScrollArea { border: none; }
+QToolTip { background: #0f1b24; border: 1px solid #1f2f3a; color: #e6edf3; }
+
+QFrame#topbar { background: #0f1b24; border-bottom: 1px solid #1f2f3a; }
+QFrame#accentBar { background: #22c3e6; border-radius: 2px; }
+QLabel#kicker { color: #22c3e6; font-family: "Noto Sans Mono CJK KR"; font-size: 11px; font-weight: 700; }
+QLabel#mutedKicker { color: #8a9aa8; font-family: "Noto Sans Mono CJK KR"; font-size: 11px; font-weight: 700; }
+QLabel#appTitle { font-size: 20px; font-weight: 800; }
+QLabel#badge { color: #22c3e6; background: #0e2a35; border: 1px solid #22c3e6; border-radius: 10px;
+               padding: 1px 10px; font-family: "Noto Sans Mono CJK KR"; font-size: 12px; font-weight: 700; }
+QFrame#vsep { background: #1f2f3a; }
+
+QPushButton#estop { background: #c62828; color: #ffffff; font-size: 21px; font-weight: 800;
+                    border: 2px solid #e05252; border-radius: 10px; min-width: 170px; min-height: 52px; }
+QPushButton#estop:hover { background: #d32f2f; }
+QPushButton#estop[latched="true"] { background: #2a1d08; color: #f0b44c; border: 2px solid #b7791f; font-size: 17px; }
+
+QFrame#strip { background: #0f1b24; border-bottom: 1px solid #1f2f3a; }
+QLabel[chip] { border-radius: 12px; padding: 3px 11px; font-weight: 700; font-size: 12px; }
+QLabel[chip="ok"]   { background: #12202a; border: 1px solid #2a3d4a; color: #e6edf3; }
+QLabel[chip="live"] { background: #0e2a35; border: 1px solid #22c3e6; color: #22c3e6; }
+QLabel[chip="warn"] { background: #2a1d08; border: 1px solid #b7791f; color: #f0b44c; }
+QLabel[chip="err"]  { background: #2a1010; border: 1px solid #c62828; color: #ff8a80; }
+QLabel[chip="off"]  { background: #0f1b24; border: 1px solid #1f2f3a; color: #8a9aa8; }
+
+QLabel#mockBanner { background: #3b2a0c; color: #f0b44c; border-bottom: 1px solid #b7791f;
+                    font-family: "Noto Sans Mono CJK KR"; font-size: 12px; font-weight: 700; padding: 7px 18px; }
+
+/* 왼쪽 아이콘 레일 */
+QFrame#rail { background: #0b141c; border-right: 1px solid #1f2f3a; }
+QToolButton#railBtn { background: transparent; border: 1px solid transparent; border-radius: 12px;
+                      color: #8a9aa8; font-size: 11px; font-weight: 600; padding: 8px 2px 6px 2px;
+                      min-width: 64px; max-width: 64px; min-height: 58px; }
+QToolButton#railBtn:hover { background: #0f1b24; border-color: #1f2f3a; color: #e6edf3; }
+QToolButton#railBtn:checked { background: #0e2a35; border: 1px solid #1d6f84; color: #22c3e6; font-weight: 700; }
+
+/* 페이지 머리 · 카드 */
+QLabel#h1 { font-size: 30px; font-weight: 800; }
+QLabel#desc { color: #8a9aa8; font-size: 14px; }
+QLabel#h2 { font-size: 16px; font-weight: 700; }
+QLabel#muted { color: #8a9aa8; font-size: 13px; }
+QLabel#mono { font-family: "Noto Sans Mono CJK KR"; font-size: 13px; }
+QLabel#monoNum { font-family: "Noto Sans Mono"; font-size: 14px; font-weight: 600; }
+QLabel#big { font-size: 26px; font-weight: 800; font-family: "Noto Sans Mono CJK KR"; color: #22c3e6; }
+QLabel#bigMuted { font-size: 26px; font-weight: 800; font-family: "Noto Sans Mono CJK KR"; color: #4f6270; }
+QLabel#jname { font-family: "Noto Sans Mono"; font-size: 14px; font-weight: 700; color: #8a9aa8; }
+QFrame#card { background: #0f1b24; border: 1px solid #1f2f3a; border-radius: 12px; }
+QFrame#inner { background: #0b141c; border: 1px solid #1f2f3a; border-radius: 10px; }
+QFrame#hline { background: #1f2f3a; max-height: 1px; min-height: 1px; border: none; }
+QFrame#warnBox { background: #2a1d08; border: 1px solid #b7791f; border-radius: 10px; }
+QLabel#warnText { color: #f0b44c; font-size: 13px; }
+QLabel#icon { background: transparent; border: none; }
+
+/* 검출 정보 타일 */
+QFrame#tile { background: #0b141c; border: 1px solid #1f2f3a; border-radius: 10px; }
+QLabel#tileVal { font-family: "Noto Sans Mono CJK KR"; font-size: 16px; font-weight: 700; color: #e6edf3; }
+QLabel#tileVal[empty="true"] { color: #4f6270; }
+
+/* 버튼: 보조(테두리) / 주(채운 시안) / 경고 / 비활성(흐림 + 점선) */
+QPushButton { background: #12202a; border: 1px solid #3a5262; border-radius: 8px; padding: 8px 16px;
+              font-weight: 600; color: #e6edf3; }
+QPushButton:hover { border-color: #22c3e6; background: #142a35; }
+QPushButton:pressed { background: #0e2a35; }
+QPushButton:disabled { color: #46545f; border: 1px dashed #24333d; background: #0d171f; }
+QPushButton[accent="true"] { background: #22c3e6; border: 1px solid #22c3e6; color: #04141b; font-weight: 800; }
+QPushButton[accent="true"]:hover { background: #55d4ef; border-color: #55d4ef; }
+QPushButton[accent="true"]:pressed { background: #1ba7c6; }
+QPushButton[accent="true"]:disabled { background: #10262e; color: #3d5f6a; border: 1px dashed #1d4250; }
+QPushButton[warn="true"] { background: #2a1d08; border: 1px solid #b7791f; color: #f0b44c; }
+QPushButton[warn="true"]:hover { background: #3b2a0c; border-color: #f0b44c; }
+QPushButton[warn="true"]:disabled { background: #14110a; color: #5f4e2c; border: 1px dashed #3d321c; }
+
+/* 조그 세그먼트 */
+QPushButton[seg] { min-width: 48px; max-width: 48px; min-height: 32px; max-height: 32px; padding: 0;
+                   font-family: "Noto Sans Mono"; font-size: 13px; font-weight: 600; border-radius: 0; }
+QPushButton[seg="first"] { border-top-left-radius: 8px; border-bottom-left-radius: 8px; }
+QPushButton[seg="last"]  { border-top-right-radius: 8px; border-bottom-right-radius: 8px; }
+QPushButton[seg="mid"], QPushButton[seg="last"] { border-left: none; }
+QPushButton[seg]:disabled { border-style: solid; border-color: #1f2c35; color: #3e4c57; background: #0d171f; }
+QPushButton[seg="mid"]:disabled, QPushButton[seg="last"]:disabled { border-left: none; }
+
+/* 캘리브 단계 스테퍼 */
+QPushButton[step] { text-align: left; padding: 8px 14px; }
+QPushButton[step="done"] { background: #0f2620; border: 1px solid #2f8f6f; color: #7ee2b8; }
+QPushButton[step="current"] { background: #22c3e6; border: 1px solid #22c3e6; color: #04141b; font-weight: 800; }
+QPushButton[step="current"]:hover { background: #55d4ef; }
+QPushButton[step]:disabled { background: #0d171f; color: #46545f; border: 1px dashed #24333d; }
+QPushButton[step="done"]:disabled { background: #0c1a17; color: #3f7a63; border: 1px dashed #24443a; }
+QPushButton[step="current"]:disabled { background: #10262e; color: #3d5f6a; border: 1px dashed #1d4250; }
+QFrame#stepLine { background: #2a3d4a; min-height: 2px; max-height: 2px; min-width: 10px; max-width: 10px; }
+
+/* 자동 운전 단계 타일 */
+QLabel[stile] { border-radius: 10px; padding: 8px 12px; font-size: 14px; font-weight: 700; min-height: 30px; }
+QLabel[stile="todo"] { background: #0b141c; border: 1px solid #1f2f3a; color: #6b7c8a; }
+QLabel[stile="done"] { background: #0f2620; border: 1px solid #2f8f6f; color: #7ee2b8; }
+QLabel[stile="now"]  { background: #0e2a35; border: 2px solid #22c3e6; color: #22c3e6; }
+QLabel[stile="pause"]{ background: #2a1d08; border: 2px solid #f0b44c; color: #f0b44c; }
+QLabel[stile="stop"] { background: #2a1010; border: 2px solid #e05252; color: #ff8a80; }
+
+QProgressBar { background: #1a2832; border: none; border-radius: 3px; max-height: 6px; min-height: 6px; }
+QProgressBar::chunk { background: #22c3e6; border-radius: 3px; }
+QSlider::groove:horizontal { height: 6px; background: #1a2832; border-radius: 3px; }
+QSlider::sub-page:horizontal { background: #22c3e6; border-radius: 3px; }
+QSlider::handle:horizontal { background: #e6edf3; width: 16px; margin: -6px 0; border-radius: 8px; }
+
+QCheckBox { spacing: 8px; }
+QCheckBox::indicator { width: 16px; height: 16px; border: 1px solid #3a5262; border-radius: 4px; background: #0b141c; }
+QCheckBox::indicator:checked { background: #22c3e6; border-color: #22c3e6; }
+
+QPlainTextEdit, QListWidget { background: #0b141c; border: 1px solid #1f2f3a; border-radius: 8px;
+                              font-family: "Noto Sans Mono CJK KR"; font-size: 12px; padding: 6px; color: #c9d4dd; }
+QListWidget::item { padding: 4px 6px; border-radius: 6px; }
+QListWidget::item:selected { background: #0e2a35; color: #22c3e6; }
+
+QFrame#footer { background: #0f1b24; border-top: 1px solid #1f2f3a; }
+QLabel#footerText { color: #8a9aa8; font-family: "Noto Sans Mono CJK KR"; font-size: 11px; }
+
+QMessageBox { background: #0f1b24; }
+QScrollBar:vertical { background: #0b141c; width: 10px; margin: 0; }
+QScrollBar::handle:vertical { background: #2a3d4a; border-radius: 4px; min-height: 30px; }
+QScrollBar::handle:vertical:hover { background: #3a5262; }
+QScrollBar::add-line, QScrollBar::sub-line { height: 0; }
+QScrollBar::add-page, QScrollBar::sub-page { background: transparent; }

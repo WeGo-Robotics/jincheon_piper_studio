@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+calib_data.json
+.pytest_cache/
+config.mock.json
+*.tmp
+*.bak*
+screenshots/
+\[*\]
